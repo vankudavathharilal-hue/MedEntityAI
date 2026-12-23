@@ -1,0 +1,7 @@
+-r requirements.txt
+jupyterlab>=4,<5
+ipykernel>=6
+mlflow>=3,<4
+matplotlib>=3.8
+fastapi>=0.110
+uvicorn>=0.30

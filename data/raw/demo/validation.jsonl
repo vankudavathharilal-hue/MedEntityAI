@@ -1,0 +1,12 @@
+{"id": "demo-validation-000", "text": "An independent team analyzed genomic findings in breast cancer.", "spans": [[49, 62]]}
+{"id": "demo-validation-001", "text": "Two articles explored type 2 diabetes and hypertension.", "spans": [[22, 37], [42, 54]]}
+{"id": "demo-validation-002", "text": "The report concerns chronic obstructive pulmonary disease.", "spans": [[20, 57]]}
+{"id": "demo-validation-003", "text": "Genetic associations with familial hypercholesterolemia were assessed.", "spans": [[26, 55]]}
+{"id": "demo-validation-004", "text": "The review covers pancreatic cancer and several pathways.", "spans": [[18, 35]]}
+{"id": "demo-validation-005", "text": "The authors describe molecular markers of multiple sclerosis.", "spans": [[42, 60]]}
+{"id": "demo-validation-006", "text": "Researchers examined acute promyelocytic leukemia.", "spans": [[21, 49]]}
+{"id": "demo-validation-007", "text": "An assay was evaluated using samples for asthma research.", "spans": [[41, 47]]}
+{"id": "demo-validation-008", "text": "Sequencing methods were compared across three laboratories.", "spans": []}
+{"id": "demo-validation-009", "text": "The trial protocol excluded records with missing values.", "spans": []}
+{"id": "demo-validation-010", "text": "The authors measured kidney tissue protein concentrations.", "spans": []}
+{"id": "demo-validation-011", "text": "A new imaging algorithm was validated on simulated images.", "spans": []}

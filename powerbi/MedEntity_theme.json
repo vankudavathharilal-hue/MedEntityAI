@@ -1,0 +1,13 @@
+{
+  "name": "MedEntityAI",
+  "dataColors": [
+    "#0D9488",
+    "#2563EB",
+    "#F59E0B",
+    "#DC2626",
+    "#475569"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#0F172A",
+  "tableAccent": "#0D9488"
+}

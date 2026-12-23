@@ -1,0 +1,12 @@
+{
+  "dataset": "demo",
+  "model": "Train-only lexicon",
+  "split": "test",
+  "precision": 0.875,
+  "recall": 0.7,
+  "f1": 0.7777777777777777,
+  "tp": 7,
+  "fp": 1,
+  "fn": 3,
+  "documents": 12
+}

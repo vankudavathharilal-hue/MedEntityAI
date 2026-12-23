@@ -1,0 +1,12 @@
+document_id,mention,start,end,result
+demo-test-000,lung cancer,21,32,TP
+demo-test-000,colorectal cancer,37,54,TP
+demo-test-001,cystic fibrosis,23,38,TP
+demo-test-002,amyotrophic lateral sclerosis,35,64,FN
+demo-test-003,pulmonary arterial hypertension,29,60,FN
+demo-test-003,hypertension,48,60,FP
+demo-test-004,acute myeloid leukemia,45,67,TP
+demo-test-005,ulcerative colitis,34,52,TP
+demo-test-006,renal cell carcinoma,23,43,FN
+demo-test-007,Parkinson disease,20,37,TP
+demo-test-007,Alzheimer disease,43,60,TP

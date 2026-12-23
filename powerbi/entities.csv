@@ -1,0 +1,59 @@
+dataset,split,document_id,mention
+demo,train,demo-train-000,breast cancer
+demo,train,demo-train-001,lung cancer
+demo,train,demo-train-002,cystic fibrosis
+demo,train,demo-train-003,diabetes mellitus
+demo,train,demo-train-004,asthma
+demo,train,demo-train-005,Parkinson disease
+demo,train,demo-train-006,Alzheimer disease
+demo,train,demo-train-007,colorectal cancer
+demo,train,demo-train-008,ovarian cancer
+demo,train,demo-train-009,rheumatoid arthritis
+demo,train,demo-train-010,multiple sclerosis
+demo,train,demo-train-011,Crohn disease
+demo,train,demo-train-012,hypertension
+demo,train,demo-train-013,hepatitis B
+demo,train,demo-train-014,sickle cell disease
+demo,train,demo-train-015,Huntington disease
+demo,train,demo-train-016,acute myeloid leukemia
+demo,train,demo-train-017,chronic kidney disease
+demo,train,demo-train-018,heart failure
+demo,train,demo-train-019,pulmonary fibrosis
+demo,train,demo-train-020,type 2 diabetes
+demo,train,demo-train-020,obesity
+demo,train,demo-train-021,prostate cancer
+demo,train,demo-train-022,melanoma
+demo,train,demo-train-023,epilepsy
+demo,train,demo-train-024,celiac disease
+demo,train,demo-train-025,systemic lupus erythematosus
+demo,train,demo-train-026,pancreatic cancer
+demo,train,demo-train-027,tuberculosis
+demo,train,demo-train-027,pneumonia
+demo,train,demo-train-028,ulcerative colitis
+demo,train,demo-train-029,Duchenne muscular dystrophy
+demo,train,demo-train-030,glioblastoma
+demo,train,demo-train-031,acute lymphoblastic leukemia
+demo,train,demo-train-031,lymphoma
+demo,train,demo-train-032,hemophilia
+demo,train,demo-train-033,osteoarthritis
+demo,train,demo-train-034,migraine
+demo,train,demo-train-035,psoriasis
+demo,validation,demo-validation-000,breast cancer
+demo,validation,demo-validation-001,type 2 diabetes
+demo,validation,demo-validation-001,hypertension
+demo,validation,demo-validation-002,chronic obstructive pulmonary disease
+demo,validation,demo-validation-003,familial hypercholesterolemia
+demo,validation,demo-validation-004,pancreatic cancer
+demo,validation,demo-validation-005,multiple sclerosis
+demo,validation,demo-validation-006,acute promyelocytic leukemia
+demo,validation,demo-validation-007,asthma
+demo,test,demo-test-000,lung cancer
+demo,test,demo-test-000,colorectal cancer
+demo,test,demo-test-001,cystic fibrosis
+demo,test,demo-test-002,amyotrophic lateral sclerosis
+demo,test,demo-test-003,pulmonary arterial hypertension
+demo,test,demo-test-004,acute myeloid leukemia
+demo,test,demo-test-005,ulcerative colitis
+demo,test,demo-test-006,renal cell carcinoma
+demo,test,demo-test-007,Parkinson disease
+demo,test,demo-test-007,Alzheimer disease

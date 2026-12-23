@@ -1,0 +1,48 @@
+{"id": "demo-train-000", "text": "Researchers examined breast cancer in a retrospective cohort.", "spans": [[21, 34]]}
+{"id": "demo-train-001", "text": "The paper reports a new assay for lung cancer.", "spans": [[34, 45]]}
+{"id": "demo-train-002", "text": "Variants were investigated in cystic fibrosis.", "spans": [[30, 45]]}
+{"id": "demo-train-003", "text": "An expression profile was compared in diabetes mellitus and controls.", "spans": [[38, 55]]}
+{"id": "demo-train-004", "text": "The review discusses asthma and airway inflammation.", "spans": [[21, 27]]}
+{"id": "demo-train-005", "text": "The study focuses on Parkinson disease in a laboratory model.", "spans": [[21, 38]]}
+{"id": "demo-train-006", "text": "Several studies described Alzheimer disease and cognitive changes.", "spans": [[26, 43]]}
+{"id": "demo-train-007", "text": "We examined proteins associated with colorectal cancer.", "spans": [[37, 54]]}
+{"id": "demo-train-008", "text": "The methods were applied to ovarian cancer samples.", "spans": [[28, 42]]}
+{"id": "demo-train-009", "text": "Associations with rheumatoid arthritis were explored.", "spans": [[18, 38]]}
+{"id": "demo-train-010", "text": "A registry of multiple sclerosis was reviewed.", "spans": [[14, 32]]}
+{"id": "demo-train-011", "text": "Researchers analyzed Crohn disease in a research dataset.", "spans": [[21, 34]]}
+{"id": "demo-train-012", "text": "The cohort included subjects with hypertension.", "spans": [[34, 46]]}
+{"id": "demo-train-013", "text": "The article reviews hepatitis B and viral mechanisms.", "spans": [[20, 31]]}
+{"id": "demo-train-014", "text": "Sequence variants associated with sickle cell disease were catalogued.", "spans": [[34, 53]]}
+{"id": "demo-train-015", "text": "Investigators described Huntington disease in a model system.", "spans": [[24, 42]]}
+{"id": "demo-train-016", "text": "Chromosomal findings in acute myeloid leukemia were analyzed.", "spans": [[24, 46]]}
+{"id": "demo-train-017", "text": "Gene activity was studied in chronic kidney disease.", "spans": [[29, 51]]}
+{"id": "demo-train-018", "text": "The report describes biomarkers for heart failure.", "spans": [[36, 49]]}
+{"id": "demo-train-019", "text": "Imaging features of pulmonary fibrosis were examined.", "spans": [[20, 38]]}
+{"id": "demo-train-020", "text": "The analysis compared type 2 diabetes and obesity.", "spans": [[22, 37], [42, 49]]}
+{"id": "demo-train-021", "text": "A cohort of prostate cancer was described alongside controls.", "spans": [[12, 27]]}
+{"id": "demo-train-022", "text": "Transcripts linked to melanoma were measured.", "spans": [[22, 30]]}
+{"id": "demo-train-023", "text": "The study examines epilepsy and its genetic associations.", "spans": [[19, 27]]}
+{"id": "demo-train-024", "text": "Records related to celiac disease were analyzed.", "spans": [[19, 33]]}
+{"id": "demo-train-025", "text": "Clinical research literature on systemic lupus erythematosus was surveyed.", "spans": [[32, 60]]}
+{"id": "demo-train-026", "text": "Expression signatures of pancreatic cancer were compared.", "spans": [[25, 42]]}
+{"id": "demo-train-027", "text": "The dataset contains mentions of tuberculosis and pneumonia.", "spans": [[33, 45], [50, 59]]}
+{"id": "demo-train-028", "text": "Samples from ulcerative colitis were compared with controls.", "spans": [[13, 31]]}
+{"id": "demo-train-029", "text": "Several variants in Duchenne muscular dystrophy were reported.", "spans": [[20, 47]]}
+{"id": "demo-train-030", "text": "Cellular changes in glioblastoma were examined.", "spans": [[20, 32]]}
+{"id": "demo-train-031", "text": "Researchers compared acute lymphoblastic leukemia and lymphoma.", "spans": [[21, 49], [54, 62]]}
+{"id": "demo-train-032", "text": "The paper considers the genetics of hemophilia.", "spans": [[36, 46]]}
+{"id": "demo-train-033", "text": "The trial protocol mentions osteoarthritis as an inclusion criterion.", "spans": [[28, 42]]}
+{"id": "demo-train-034", "text": "Evidence regarding migraine was summarized.", "spans": [[19, 27]]}
+{"id": "demo-train-035", "text": "An association with psoriasis was explored.", "spans": [[20, 29]]}
+{"id": "demo-train-036", "text": "Breast tissue was collected for a molecular analysis.", "spans": []}
+{"id": "demo-train-037", "text": "The authors extracted RNA and performed quality control.", "spans": []}
+{"id": "demo-train-038", "text": "Statistical analyses used an independent validation cohort.", "spans": []}
+{"id": "demo-train-039", "text": "A laboratory instrument measured protein concentrations.", "spans": []}
+{"id": "demo-train-040", "text": "Investigators reported a comparison of two algorithms.", "spans": []}
+{"id": "demo-train-041", "text": "The abstract contains no disease mention.", "spans": []}
+{"id": "demo-train-042", "text": "The lung tissue sample was stored for later analysis.", "spans": []}
+{"id": "demo-train-043", "text": "Cells were cultured under standardized conditions.", "spans": []}
+{"id": "demo-train-044", "text": "Data quality varied across the available records.", "spans": []}
+{"id": "demo-train-045", "text": "The authors included age and sampling date as covariates.", "spans": []}
+{"id": "demo-train-046", "text": "Protein expression was measured in a synthetic model.", "spans": []}
+{"id": "demo-train-047", "text": "The paper summarizes assay calibration and reliability.", "spans": []}

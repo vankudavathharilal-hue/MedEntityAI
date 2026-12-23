@@ -1,0 +1,12 @@
+{"id": "demo-test-000", "text": "The article compares lung cancer and colorectal cancer transcriptomes.", "spans": [[21, 32], [37, 54]]}
+{"id": "demo-test-001", "text": "Variants in a study of cystic fibrosis were recorded.", "spans": [[23, 38]]}
+{"id": "demo-test-002", "text": "The review summarizes evidence for amyotrophic lateral sclerosis.", "spans": [[35, 64]]}
+{"id": "demo-test-003", "text": "Several mechanisms linked to pulmonary arterial hypertension were discussed.", "spans": [[29, 60]]}
+{"id": "demo-test-004", "text": "Investigators examined molecular profiles in acute myeloid leukemia.", "spans": [[45, 67]]}
+{"id": "demo-test-005", "text": "The dataset describes research on ulcerative colitis.", "spans": [[34, 52]]}
+{"id": "demo-test-006", "text": "Published abstracts on renal cell carcinoma were screened.", "spans": [[23, 43]]}
+{"id": "demo-test-007", "text": "Two papers compared Parkinson disease with Alzheimer disease.", "spans": [[20, 37], [43, 60]]}
+{"id": "demo-test-008", "text": "A new model was evaluated against two existing approaches.", "spans": []}
+{"id": "demo-test-009", "text": "Lung and kidney tissue samples were catalogued.", "spans": []}
+{"id": "demo-test-010", "text": "The research team released a reproducible analysis script.", "spans": []}
+{"id": "demo-test-011", "text": "Laboratory staff calibrated an imaging device before collection.", "spans": []}
